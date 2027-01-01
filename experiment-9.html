@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Product Grid</title>
+    <style>
+        body {
+            background-color: #f5f5f5;
+        }
+        .container {
+            border: 2px solid black;
+            padding: 15px;
+            min-height: 350px;
+        }
+        h2 {
+            text-align: center;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+        .card {
+            background-color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0px 3px 5px lightgray;
+        }
+        .card p {
+            font-size: 14px;
+        }
+        @media (max-width: 1024px) {
+            .products {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .products {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Responsive Product Grid</h2>
+    <div class="products">
+        <div class="card">
+            <img src="C:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-22 182249.png" alt="Product 1">
+            <h3>Product 1</h3>
+            <p>High-quality item with great features.</p>
+            <b>₹499</b>
+        </div>
+        <div class="card">
+            <img src="C:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-22 182345.png" alt="Product 2">
+            <h3>Product 2</h3>
+            <p>Durable and stylish for daily use.</p>
+            <b>₹799</b>
+        </div>
+        <div class="card">
+            <img src="C:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-22 182416.png" alt="Product 3">
+            <h3>Product 3</h3>
+            <p>Lightweight and comfortable.</p>
+            <b>₹1,299</b>
+        </div>
+        <div class="card">
+            <img src="C:\Users\user\OneDrive\Pictures\Screenshots\Screenshot 2026-12-22 182436.png" alt="Product 4">
+            <h3>Product 4</h3>
+            <p>Trendy design with premium quality.</p>
+            <b>₹999</b>
+        </div>
+    </div>
+</div>
+</body>
+<body>
+    <p>Siya Sharma</p>
+    <p>2026B15410027</p>
+</body>
+</html>
