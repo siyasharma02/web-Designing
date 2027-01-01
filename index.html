@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>Online Book Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    background-color: burlywood;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.title {
+    background-color: burlywood;
+    margin: 20px;
+    padding: 20px;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    padding: 30px;
+    text-align: center;
+    justify-content: center;
+}
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    gap: 40px;
+    margin: 40px;
+}
+
+.book {
+    background-color: burlywood;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px gray;
+    align-items: center;
+}
+
+.book h3 {
+    margin: 10px;
+}
+
+.price {
+    background-color: white;
+    height: 30px;
+}
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+    .book-grid {
+        grid-template-columns: repeat(2, 200px);
+        justify-content: center;
+        gap: 20px;
+        grid-auto-flow: row;
+    }
+}
+/* Mobile */
+@media screen and (max-width: 480px) {
+    .book-grid {
+        grid-template-columns: 200px;
+        justify-content: center;
+        gap: 20px;
+    }
+}</style>
+</head>
+<section class="container">
+    <div class="title">Online Book Store</div>
+    <div class="book-grid">
+        <div class="book">
+            <h3>Python</h3>
+            <div class="price">Price: ₹350</div>
+        </div>
+        <div class="book">
+            <h3>Java</h3>
+            <div class="price">Price: ₹250</div>
+        </div>
+        <div class="book">
+            <h3>Web Design</h3>
+            <div class="price">Price: ₹300</div>
+        </div>
+        <div class="book">
+            <h3>Databases</h3>
+            <div class="price">Price: ₹280</div>
+        </div>
+        <div class="book">
+            <h3>Networks</h3>
+            <div class="price">Price: ₹509</div>
+        </div>
+        <div class="book">
+            <h3>AI Robotics</h3>
+            <div class="price">Price: ₹509</div>
+        </div>
+    </div>
+</section>
+</body>
+</html>
